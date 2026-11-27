@@ -1,4 +1,4 @@
-# YouZhi AI
+# Kingdom AI
 
 Open-source Document Intelligence & High-Precision OCR research and engineering, built for verifiable financial, scientific, and enterprise document parsing.
 
