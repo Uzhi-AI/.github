@@ -2,20 +2,19 @@
 
 **Open-Source Document Intelligence & High-Precision OCR Model Family (Apache-2.0)**
 
-Uzhi AI builds compact, verifiable, production-ready document intelligence models and engines covering the complete **Read → Audit → Write** closed loop — featuring cell-level visual grounding, zero-GPU pure-CPU accessibility, and single-GPU / Ascend NPU enterprise deployment.
+Uzhi AI builds compact, verifiable, production-ready document intelligence models and SDKs — delivering traceable structured Markdown and JSON with block- and cell-level visual grounding for LLMs, RAG knowledge bases, and agentic applications across **NVIDIA GPUs (CUDA)** and **Huawei Ascend & domestic AI accelerators**.
 
-## Open-Source Model & Toolkit Family
+## Open-Source Model Family
 
-| Project | Role | Highlights |
-| :--- | :--- | :--- |
-| **[Uzhi-OCR Prism 3.1](https://github.com/Uzhi-AI/Uzhi-OCR-Prism-3.1)** | Two-Stage Visual Document Parsing VLM (**1.2B**) | End-to-end two-stage layout + high-resolution region parsing with strong cross-domain generalization, complex merged tables, formulas, and structured table semantics; runs on NVIDIA CUDA & Huawei Ascend 910B |
-| **[Uzhi-OCR Luma 3.1](https://github.com/Uzhi-AI/Uzhi-OCR-Luma-3.1)** | Single-Pass Visual Document Parsing VLM (**0.85B**) | Ultra-compact `1.7 GB` BF16 single-weight single-pass document parsing (zero external detector, native vLLM / vLLM-Ascend) |
-| **Uzhi-OCR-Zero** | Pure-CPU, Zero-GPU Document Parsing Engine | 100% Apache-2.0 pure-CPU parsing stack for ordinary Windows / macOS / Linux PCs with **0 GPU / 0 VLM** |
-| **Uzhi-OCR-Hybrid** | Intelligent Hybrid Document Parsing Gateway | Routes native readable PDFs to `Uzhi-OCR-Zero` and scanned/complex pages to GPU OCR |
+| Model | Architecture | Positioning | Status |
+| :--- | :--- | :--- | :---: |
+| **[Uzhi-OCR-Prism 3.2](https://github.com/Uzhi-AI/uzhi-ocr-prism)** ([Weights](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Prism-3.2)) | Unified Two-Stage VLM (1.2B, Qwen) | High-precision document parsing: general documents, complex merged tables, formulas, chemical SMILES, financial verification & domain customization | **Released Now** |
+| **Uzhi-OCR-Luma** | Single-Pass VLM | Direct single-stage output for high-throughput and real-world photo document parsing | *Coming Soon* |
+| **Uzhi-OCR-Zero** | Pure-CPU / Zero-GPU Engine | Zero-GPU cross-platform parser natively supporting **both born-digital PDFs and scanned documents** | *Coming Soon* |
 
 ## Links
 
+- **GitHub Organization**: [https://github.com/Uzhi-AI](https://github.com/Uzhi-AI)
 - **Hugging Face**: [https://huggingface.co/Uzhi-AI](https://huggingface.co/Uzhi-AI)
-- **ModelScope**: [https://modelscope.cn/organization/Uzhi-AI](https://modelscope.cn/organization/Uzhi-AI)
 - **Website**: [https://www.kingdomai.com](https://www.kingdomai.com)
 - **Maintained by**: Uzhi AI (优智科技)
