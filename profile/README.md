@@ -1,8 +1,8 @@
-# Uzhi AI (优智科技)
+# KingdomAI (优智科技)
 
 **Open-Source Document Intelligence & High-Precision OCR Model Family (Apache-2.0)**
 
-Uzhi AI builds compact, verifiable, production-ready document intelligence models and SDKs — delivering traceable structured Markdown and JSON with block- and cell-level visual grounding for LLMs, RAG knowledge bases, and agentic applications across **NVIDIA GPUs (CUDA)** and **Huawei Ascend & domestic AI accelerators**.
+KingdomAI builds compact, verifiable, production-ready document intelligence models and SDKs — delivering traceable structured Markdown and JSON with block- and cell-level visual grounding for LLMs, RAG knowledge bases, and agentic applications across **NVIDIA GPUs (CUDA)** and **Huawei Ascend & domestic AI accelerators**.
 
 ## Open-Source Model Family
 
@@ -19,4 +19,4 @@ Uzhi AI builds compact, verifiable, production-ready document intelligence model
 - **GitHub Organization**: [https://github.com/Uzhi-AI](https://github.com/Uzhi-AI)
 - **Hugging Face**: [https://huggingface.co/Uzhi-AI](https://huggingface.co/Uzhi-AI)
 - **Website**: [https://www.kingdomai.com](https://www.kingdomai.com)
-- **Maintained by**: Uzhi AI (优智科技)
+- **Maintained by**: KingdomAI (优智科技)
