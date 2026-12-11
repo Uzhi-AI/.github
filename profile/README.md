@@ -18,5 +18,6 @@ KingdomAI builds compact, verifiable, production-ready document intelligence mod
 
 - **GitHub Organization**: [https://github.com/Uzhi-AI](https://github.com/Uzhi-AI)
 - **Hugging Face**: [https://huggingface.co/Uzhi-AI](https://huggingface.co/Uzhi-AI)
-- **Website**: [https://www.kingdomai.com](https://www.kingdomai.com)
+- **Official Website**: [https://uzhi-ocr.kingdomai.com](https://uzhi-ocr.kingdomai.com)
+- **Company Website**: [https://www.kingdomai.com](https://www.kingdomai.com)
 - **Maintained by**: KingdomAI (优智科技)
